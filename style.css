@@ -78,6 +78,24 @@ header p {
   margin-bottom: 1rem;
 }
 
+.container ol {
+  padding-left: 1rem;
+}
+
+.container ol li {
+  margin: 0.5rem 0;
+}
+
+.container ol li a {
+  text-decoration: none;
+  color: #33A1E0;
+  font-weight: 500;
+}
+
+.container ol li a:hover {
+  text-decoration: underline;
+  color: #154D71;
+}
 .container ul {
   list-style: none;
   padding-left: 1rem;
